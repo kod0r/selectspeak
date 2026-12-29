@@ -34,6 +34,11 @@
   body.square { --r-card:0; --r-btn:0; --r-dot:0; --r-toggle:0; --r-knob:0; }
 </style></head>
 <body>
+  <div class="card toggle">
+    <div><div id="radiusLbl">Square corners</div><div class="hint">Disable border radius</div></div>
+    <button class="switch" id="square" role="switch" aria-checked="false" aria-labelledby="radiusLbl"></button>
+  </div>
+
   <div class="card status" role="status" aria-live="polite"><span class="dot" id="dot"></span><span id="statusText">Connecting…</span></div>
 
   <div class="card">
@@ -55,11 +60,6 @@
   <div class="card toggle">
     <div><div id="autoLbl">Auto-read on select</div><div class="hint">Reads whatever you highlight</div></div>
     <button class="switch" id="auto" role="switch" aria-checked="false" aria-labelledby="autoLbl"></button>
-  </div>
-
-  <div class="card toggle">
-    <div><div id="radiusLbl">Square corners</div><div class="hint">Disable border radius</div></div>
-    <button class="switch" id="square" role="switch" aria-checked="false" aria-labelledby="radiusLbl"></button>
   </div>
 
   <div class="card">

@@ -4,6 +4,9 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 
 ## [Unreleased]
 
+### Added
+- "Square corners / Disable border radius" setting for the control panel.
+
 ## [0.2.0] - 2026-10-21
 
 ### Added

@@ -49,6 +49,10 @@ def test_state_round_trip_and_clamp():
     s.save()
     s2 = config.State.load(cfg)
     assert s2.speed == config.SPEEDS[-1] and s2.auto_read is True
+    s.square_corners = True
+    s.save()
+    s3 = config.State.load(cfg)
+    assert s3.square_corners is True
 
 
 def test_step_speed():

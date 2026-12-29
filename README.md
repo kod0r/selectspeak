@@ -68,7 +68,7 @@ Start it at login with `selectspeak autostart on`. Check your setup any time wit
 
 On macOS, `Ctrl+Alt` is `⌃⌥`. All hotkeys are configurable.
 
-The **control panel** (tray icon > Open panel) has the engine, voice and speed controls, a voice preview button, the auto-read switch, a Stop button and a box to paste text into. With the box empty, **Read clipboard** reads whatever you last copied.
+The **control panel** (tray icon > Open panel) has the engine, voice and speed controls, a voice preview button, the auto-read switch, a Stop button, a **Square corners** toggle, and a box to paste text into. With the box empty, **Read clipboard** reads whatever you last copied.
 
 From the **command line**:
 
