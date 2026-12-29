@@ -2,6 +2,8 @@
 
 **Select text anywhere on your desktop and hear it read aloud, fast, with natural voices that run entirely on your computer.**
 
+Forked from [SandyDRawat/selectspeak](https://github.com/SandyDRawat/selectspeak) — original desktop TTS app by SandyDRawat. All fixes and changes here are maintained under this fork.
+
 Highlight a paragraph in a browser, PDF, e-book, editor or terminal, press a hotkey (or just select it with auto-read on), and it starts reading. Turn the speed up to 2x, 2.5x or 3x to get through your reading list faster. No cloud, no account, no per-character fees.
 
 [![CI](https://github.com/kod0r/selectspeak/actions/workflows/ci.yml/badge.svg)](https://github.com/kod0r/selectspeak/actions/workflows/ci.yml)
