@@ -6,7 +6,7 @@ Security fixes go into the latest release only.
 
 ## Reporting a vulnerability
 
-Please do not open a public issue. Report it privately through [GitHub's private vulnerability reporting](https://github.com/SandyDRawat/selectspeak/security/advisories/new). Include steps to reproduce and the version you tested (`selectspeak --version`).
+Please do not open a public issue. Report it privately through [GitHub's private vulnerability reporting](https://github.com/kod0r/selectspeak/security/advisories/new). Include steps to reproduce and the version you tested (`selectspeak --version`).
 
 Expect an acknowledgement within 7 days. Once a fix is released, the advisory is published with credit to you, unless you would rather stay anonymous.
 

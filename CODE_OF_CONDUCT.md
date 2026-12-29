@@ -28,7 +28,7 @@ This applies in all project spaces: issues, pull requests, discussions, and anyw
 
 ## Reporting
 
-Report unacceptable behaviour privately to the maintainers by opening a [private security advisory](https://github.com/SandyDRawat/selectspeak/security/advisories/new) and marking it as a conduct report. GitHub keeps it visible only to maintainers. All reports are reviewed promptly and kept confidential.
+Report unacceptable behaviour privately to the maintainers by opening a [private security advisory](https://github.com/kod0r/selectspeak/security/advisories/new) and marking it as a conduct report. GitHub keeps it visible only to maintainers. All reports are reviewed promptly and kept confidential.
 
 ## Enforcement
 

@@ -22,7 +22,7 @@ APP = "selectspeak"
 DEFAULT_CONFIG_TOML = """\
 # selectspeak configuration.
 # Every key is optional; anything you delete falls back to the built-in default.
-# Docs: https://github.com/SandyDRawat/selectspeak#configuration
+# Docs: https://github.com/kod0r/selectspeak#configuration
 
 [server]
 host = "127.0.0.1"

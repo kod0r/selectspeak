@@ -16,7 +16,7 @@ For anything bigger than a small fix, open an issue first so we can agree on the
 ## Development setup
 
 ```bash
-git clone https://github.com/SandyDRawat/selectspeak
+git clone https://github.com/kod0r/selectspeak
 cd selectspeak
 uv venv && uv pip install -e ".[dev,piper]"    # or: python -m venv .venv && pip install -e ".[dev,piper]"
 .venv/bin/selectspeak download kokoro

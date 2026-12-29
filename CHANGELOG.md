@@ -37,6 +37,6 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 - Engine plugins through the `selectspeak.engines` entry-point group.
 - Start at login on macOS, Windows and Linux.
 
-[Unreleased]: https://github.com/SandyDRawat/selectspeak/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/SandyDRawat/selectspeak/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/SandyDRawat/selectspeak/releases/tag/v0.1.0
+[Unreleased]: https://github.com/kod0r/selectspeak/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/kod0r/selectspeak/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/kod0r/selectspeak/releases/tag/v0.1.0

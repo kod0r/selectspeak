@@ -54,9 +54,9 @@ piper = "selectspeak.engines.piper:PiperEngine"
 system = "selectspeak.engines.system:SystemEngine"
 
 [project.urls]
-Homepage = "https://github.com/SandyDRawat/selectspeak"
-Issues = "https://github.com/SandyDRawat/selectspeak/issues"
-Changelog = "https://github.com/SandyDRawat/selectspeak/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/kod0r/selectspeak"
+Issues = "https://github.com/kod0r/selectspeak/issues"
+Changelog = "https://github.com/kod0r/selectspeak/blob/main/CHANGELOG.md"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/selectspeak"]

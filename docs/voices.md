@@ -46,7 +46,7 @@ voices_file = "~/models/voices-v1.0.bin"
 
 ## 2. Piper: drop in voice files
 
-Install the extra first: `uv tool install "selectspeak[piper] @ git+https://github.com/SandyDRawat/selectspeak"`.
+Install the extra first: `uv tool install "selectspeak[piper] @ git+https://github.com/kod0r/selectspeak"`.
 
 Then either download by name:
 
