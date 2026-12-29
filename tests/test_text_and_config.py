@@ -65,3 +65,8 @@ def test_piper_voice_urls():
     onnx, js = voice_urls("en_US-lessac-medium")
     assert onnx.endswith("/en/en_US/lessac/medium/en_US-lessac-medium.onnx")
     assert js == onnx + ".json"
+
+
+def test_clean_strips_markdown_emphasis():
+    from selectspeak.text import clean
+    assert clean("**bold** and *italic* and __underline__ and _em_") == "bold and italic and underline and em"

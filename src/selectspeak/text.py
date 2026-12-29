@@ -10,8 +10,12 @@ _SPACE = re.compile(r"\s+")
 
 
 def clean(text: str) -> str:
-    """Join lines broken by PDFs and terminals, and collapse whitespace."""
+    """Join lines, collapse whitespace, strip markdown emphasis markers."""
     text = re.sub(r"(\w)-\n(\w)", r"\1\2", text)  # re-join hyphenated line breaks
+    text = re.sub(r"\*\*(.*?)\*\*", r"\1", text)  # strip bold markers
+    text = re.sub(r"\*(.*?)\*", r"\1", text)  # strip italic markers
+    text = re.sub(r"__(.*?)__", r"\1", text)  # strip bold underscore markers
+    text = re.sub(r"_(.*?)_", r"\1", text)  # strip italic underscore markers
     return text.strip()
 
 
