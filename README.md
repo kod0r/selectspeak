@@ -4,7 +4,7 @@
 
 Highlight a paragraph in a browser, PDF, e-book, editor or terminal, press a hotkey (or just select it with auto-read on), and it starts reading. Turn the speed up to 2x, 2.5x or 3x to get through your reading list faster. No cloud, no account, no per-character fees.
 
-[![CI](https://github.com/SandyDRawat/selectspeak/actions/workflows/ci.yml/badge.svg)](https://github.com/SandyDRawat/selectspeak/actions/workflows/ci.yml)
+[![CI](https://github.com/kod0r/selectspeak/actions/workflows/ci.yml/badge.svg)](https://github.com/kod0r/selectspeak/actions/workflows/ci.yml)
 ![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Windows%20%7C%20Linux-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -26,8 +26,8 @@ Highlight a paragraph in a browser, PDF, e-book, editor or terminal, press a hot
 You need Python 3.10 or newer. The cleanest way is [uv](https://docs.astral.sh/uv/) or [pipx](https://pipx.pypa.io/), which install command-line apps in their own environment.
 
 ```bash
-uv tool install git+https://github.com/SandyDRawat/selectspeak
-# or: pipx install git+https://github.com/SandyDRawat/selectspeak
+uv tool install git+https://github.com/kod0r/selectspeak
+# or: pipx install git+https://github.com/kod0r/selectspeak
 
 selectspeak download kokoro      # one-time, about 350 MB, checksum-verified
 selectspeak run                  # tray icon + hotkeys + auto-read
@@ -36,7 +36,7 @@ selectspeak run                  # tray icon + hotkeys + auto-read
 Optional Piper voices:
 
 ```bash
-uv tool install "selectspeak[piper] @ git+https://github.com/SandyDRawat/selectspeak"
+uv tool install "selectspeak[piper] @ git+https://github.com/kod0r/selectspeak"
 selectspeak download piper en_US-lessac-medium en_GB-alba-medium
 ```
 
