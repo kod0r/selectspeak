@@ -69,4 +69,5 @@ def test_piper_voice_urls():
 
 def test_clean_strips_markdown_emphasis():
     from selectspeak.text import clean
+
     assert clean("**bold** and *italic* and __underline__ and _em_") == "bold and italic and underline and em"
