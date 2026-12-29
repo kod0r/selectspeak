@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "selectspeak"
-version = "0.2.0"
+version = "0.3.0"
 description = "Select text anywhere on your desktop and hear it read aloud with natural, local, open-source voices."
 readme = "README.md"
 license = "MIT"
