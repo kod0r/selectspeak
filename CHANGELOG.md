@@ -7,6 +7,10 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 ### Added
 - "Square corners / Disable border radius" setting for the control panel.
 
+### Fixed
+- Don't wipe clipboard when pyperclip.paste fails.
+- Strip markdown emphasis markers before TTS reads text.
+
 ## [0.2.0] - 2026-10-21
 
 ### Added

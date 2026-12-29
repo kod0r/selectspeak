@@ -48,8 +48,10 @@ def copy_selection(timeout: float = 0.6) -> str | None:
     """Press the copy shortcut and return what it copied, leaving the old clipboard text in place."""
     try:
         previous = pyperclip.paste()
+        had_clipboard = True
     except pyperclip.PyperclipException:
         previous = None
+        had_clipboard = False
     sentinel = f"selectspeak-{uuid.uuid4()}"
     pyperclip.copy(sentinel)
     _send_copy()
@@ -60,7 +62,8 @@ def copy_selection(timeout: float = 0.6) -> str | None:
         text = pyperclip.paste()
         if text != sentinel:
             break
-    pyperclip.copy(previous if previous is not None else "")
+    if had_clipboard:
+        pyperclip.copy(previous)
     return None if text == sentinel else text
 
 
